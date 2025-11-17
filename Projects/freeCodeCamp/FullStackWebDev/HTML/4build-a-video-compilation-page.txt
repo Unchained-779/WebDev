@@ -1,0 +1,54 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>Video Compilation Page</h1>
+        <p>With this page , we will learn about video compilation.
+            We will insert various videos in this page and we will learn how to embed any video on any html document!</p>
+    <section>
+        <h2>This is the first section</h2>
+        <p> We will learn about the types of video inputs here.</p>
+        <iframe
+        src="https://www.youtube.com/watch?v=EO3hZNHEcSY"
+        title="Air India Crash"
+        height="400"
+        width="500"
+        ></iframe>
+    </section>
+        <section>
+        <h2>This is the second section</h2>
+        <p> We will learn more about the types of video inputs here.</p>
+        <iframe
+        src="https://www.youtube.com/watch?v=1tw7sZu3PwA"
+        title="Bihar Election Phase-2"
+        height="400"
+        width="500"
+        ></iframe>
+    </section>
+    
+        <section>
+        <h2>This is the third section</h2>
+        <p> We will learn the most about the types of video inputs here.</p>
+        <iframe
+        src="https://www.youtube.com/watch?v=8Z_Tevm-MPA"
+        title="Bihar Election Final Talk"
+        height="400"
+        width="500"
+        ></iframe>
+    </section>
+    </main>
+
+</body>
+
+</html>
+
+** end of index.html **
+
