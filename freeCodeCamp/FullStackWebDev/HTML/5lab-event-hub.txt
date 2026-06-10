@@ -1,0 +1,58 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Event Hub</title>
+</head>
+
+<body>
+    <header>
+        <h1>Event Hub</h1>
+        <nav>
+            <ul>
+                <li>
+                <a href="#upcoming-events">Upcoming Events</a>
+            </li>
+                <li>
+                <a href="#past-events">Past Events</a>
+            </li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <section id="upcoming-events">
+        <h2>
+            Upcoming Events
+        </h2>
+        <article>
+            <h3>MahaShivratri</h3>
+            <p>It is the wedding ceremony of Lord Shiva and Maa Parwati</p>
+        </article>
+        <article>
+            <h3>Holi</h3>
+            <p>It is the best festival of color in the whole world</p>
+        </article>
+    </section>
+    <section id="past-events">
+        <h2>Past Events</h2>
+        <article>
+            <h3>Diwali</h3>
+            <p>It is the festival of festival of lights.</p>
+            <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event1.jpg" alt="This is a image of diwali">
+        </article>
+        <article>
+            <h3>Dussehra</h3>
+            <p>It is the celebration of all 9 forms of Maa Durga.</p>
+            <img src="https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg" alt="This is the image of Goddess Durga">
+        </article>
+    </section>
+</main>
+</body>
+
+</html>
+
+** end of index.html **
+
